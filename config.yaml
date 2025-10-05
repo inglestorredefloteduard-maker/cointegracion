@@ -1,0 +1,21 @@
+
+# Universo y ventanas
+universe_top_n: 30          # top-N por volumen 24h (USDT perps)
+timeframe: 1m               # timeframe de análisis
+lookback_minutes: 240       # 4h de histórico (rolling)
+
+# Umbrales de señales idiosincráticas
+corr_abs_max: 0.20          # |corr(coin, BTC)| < 0.20 para considerarla “descorrelacionada”
+z_enter: 2.0                # z-score residual para gatillar señal
+z_exit: 0.75                # nivel de salida informativa
+min_zvol: 1.0               # z-score de volumen mínimo
+min_liquidity_usd: 2000000  # (placeholder, no usado en esta versión)
+
+# Re-cálculo/actualización
+refresh_seconds: 60         # cada minuto
+
+# Telegram (opcional)
+telegram:
+  enabled: false
+  bot_token: ""
+  chat_id: ""
